@@ -1,0 +1,96 @@
+
+/* KOTOVA ONE – Employee Layout */
+
+.employee-shell {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-background);
+}
+
+.employee-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: var(--color-sidebar);
+  color: white;
+}
+
+.employee-header strong {
+  font-size: 16px;
+  letter-spacing: 0.4px;
+}
+
+.employee-header p {
+  font-size: 12px;
+  color: var(--color-sidebar-muted);
+}
+
+.employee-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-primary);
+  font-weight: 600;
+}
+
+.employee-content {
+  flex: 1;
+  padding: 20px 16px;
+}
+
+.employee-navigation {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 10px 0;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+}
+
+.employee-navigation button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.employee-navigation button.active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.employee-demo {
+  margin-top: 32px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.employee-demo summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.employee-demo .demo-switcher {
+  margin-top: 12px;
+}

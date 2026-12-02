@@ -1,0 +1,172 @@
+
+/* KOTOVA ONE – Work Calendar */
+
+.calendar-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.calendar-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: var(--color-primary);
+}
+
+.calendar-controls select {
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.calendar-alert-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-error-text);
+  font-size: 15px;
+}
+
+.calendar-unassigned {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.calendar-open-card {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-error-bg);
+}
+
+.calendar-open-card p {
+  margin: 5px 0 8px;
+  font-size: 12px;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.calendar-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.calendar-legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  border: 1px solid var(--color-border);
+}
+
+.legend-booked {
+  background: var(--color-primary-light);
+}
+
+.legend-absence {
+  background: var(--color-error-bg);
+}
+
+.legend-off {
+  background: var(--color-neutral-bg);
+}
+
+.calendar-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.calendar-grid {
+  display: grid;
+  min-width: max-content;
+}
+
+.calendar-time-column,
+.calendar-employee-column {
+  border-right: 1px solid var(--color-border);
+}
+
+.calendar-column-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 66px;
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-low);
+  font-size: 12px;
+}
+
+.calendar-column-header small {
+  color: var(--color-text-muted);
+  margin-top: 3px;
+}
+
+.calendar-hour {
+  padding: 5px 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.calendar-track {
+  position: relative;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    var(--color-border) calc(100% - 1px)
+  );
+}
+
+.calendar-track.absent {
+  background-color: var(--color-error-bg);
+}
+
+.calendar-track.off-duty {
+  background-color: var(--color-neutral-bg);
+}
+
+.calendar-event {
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  padding: 9px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: var(--color-primary-light);
+  border: 1px solid var(--color-outline);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.calendar-event small {
+  color: var(--color-primary-dark);
+  font-weight: 500;
+}
+
+.calendar-event-status {
+  color: var(--color-success-text);
+  font-size: 11px;
+}

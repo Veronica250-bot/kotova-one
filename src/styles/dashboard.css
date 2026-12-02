@@ -1,0 +1,334 @@
+
+/* KOTOVA ONE – Dashboard */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-header,
+.table-header,
+.absence-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dashboard-header p,
+.absence-header p {
+  color: var(--color-text-muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.dashboard-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+/* Summary cards */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat-card,
+.dashboard-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.stat-icon.primary {
+  color: var(--color-primary);
+}
+
+.stat-icon.success {
+  color: var(--color-success);
+}
+
+.stat-icon.error {
+  color: var(--color-error);
+}
+
+.stat-icon.warning {
+  color: var(--color-warning);
+}
+
+/* Shared buttons */
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 12px;
+  transition: var(--transition-fast);
+}
+
+.primary-button {
+  background: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.primary-button:hover {
+  background: var(--color-primary-hover);
+}
+
+.secondary-button {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-primary-dark);
+}
+
+.secondary-button:hover {
+  background: var(--color-primary-light);
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  opacity: 0.5;
+}
+
+/* Absence management */
+
+.absence-header {
+  padding-bottom: 16px;
+}
+
+.absence-header h2 {
+  margin-top: 8px;
+}
+
+.absence-visit {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.absence-visit > svg {
+  color: var(--color-warning);
+  flex-shrink: 0;
+}
+
+.absence-visit-info {
+  flex: 1;
+}
+
+.absence-visit-info p {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.absence-visit-info small {
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+/* Status labels */
+
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-tag.booked {
+  background: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.status-tag.open {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.status-tag.unpublished {
+  background: var(--color-neutral-bg);
+  color: var(--color-neutral-text);
+}
+
+.status-tag.urgent {
+  background: var(--color-error-bg);
+  color: var(--color-error-text);
+}
+
+/* Table */
+
+.table-header {
+  margin-bottom: 16px;
+}
+
+.visit-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  background: var(--color-neutral-bg);
+}
+
+.visit-filters button {
+  border: none;
+  padding: 7px 10px;
+  background: transparent;
+  border-radius: 6px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.visit-filters button.active {
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.visits-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 580px;
+}
+
+.visits-table th {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  padding: 12px;
+  background: var(--color-surface-low);
+}
+
+.visits-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 12px;
+}
+
+.visits-table td small {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.visits-table tr:last-child td {
+  border-bottom: none;
+}
+
+.unassigned-text {
+  color: var(--color-error-text);
+}
+
+/* Feedback and empty states */
+
+.dashboard-feedback {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.dashboard-feedback.success,
+.all-covered {
+  background: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.dashboard-feedback.error {
+  background: var(--color-error-bg);
+  color: var(--color-error-text);
+}
+
+.all-covered {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.empty-state > svg {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+.empty-state p,
+.no-visits {
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.no-visits {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card,
+  .dashboard-panel {
+    padding: 14px;
+  }
+
+  .absence-visit {
+    flex-wrap: wrap;
+  }
+
+  .absence-visit-info {
+    min-width: 60%;
+  }
+}

@@ -1,0 +1,143 @@
+
+/* KOTOVA ONE – Employee Directory */
+
+.employees-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.employee-directory-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.employee-search {
+  display: flex;
+  flex: 1;
+  min-width: 200px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+}
+
+.employee-search input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.employee-directory-controls select {
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.employee-directory-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 16px;
+}
+
+.directory-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.directory-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.directory-card-header p {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.directory-avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}
+
+.directory-status {
+  align-self: flex-start;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--color-neutral-bg);
+  color: var(--color-neutral-text);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.directory-status.working {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.directory-status.available {
+  background: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.directory-status.sick {
+  background: var(--color-error-bg);
+  color: var(--color-error-text);
+}
+
+.directory-information {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.directory-information p,
+.directory-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.directory-information svg,
+.directory-detail svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.directory-section {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+.directory-section h3 {
+  font-size: 13px;
+}

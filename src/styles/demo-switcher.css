@@ -1,0 +1,103 @@
+
+/* KOTOVA ONE – Demo User Switcher */
+
+.demo-switcher {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.demo-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: var(--color-text-muted);
+}
+
+.demo-users {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.demo-user-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 8px 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  text-align: left;
+  transition: var(--transition-fast);
+}
+
+.demo-user-btn:hover {
+  background: var(--color-neutral-bg);
+}
+
+.demo-user-btn.active {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.demo-user-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.demo-user-role {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.demo-reset-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  font-size: 11px;
+  transition: var(--transition-fast);
+}
+
+.demo-reset-btn:hover {
+  background: var(--color-neutral-bg);
+}
+
+/* Dark sidebar variant */
+
+.sidebar .demo-switcher {
+  border-color: var(--color-sidebar-active);
+}
+
+.sidebar .demo-label,
+.sidebar .demo-user-btn,
+.sidebar .demo-reset-btn {
+  color: var(--color-sidebar-muted);
+}
+
+.sidebar .demo-user-btn:hover,
+.sidebar .demo-reset-btn:hover {
+  background: var(--color-sidebar-active);
+  color: var(--color-on-sidebar);
+}
+
+.sidebar .demo-user-btn.active {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.sidebar .demo-reset-btn {
+  border-color: var(--color-sidebar-muted);
+}
+

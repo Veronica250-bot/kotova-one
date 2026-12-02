@@ -1,0 +1,83 @@
+
+/* KOTOVA ONE – Design Tokens */
+
+:root {
+  /* Navigation */
+  --color-sidebar: #1C1D36;
+  --color-on-sidebar: #FFFFFF;
+  --color-sidebar-muted: #A9A8C8;
+  --color-sidebar-active: #2D2E48;
+
+  /* Primary */
+  --color-primary: #6266E8;
+  --color-on-primary: #FFFFFF;
+  --color-primary-hover: #4A4DCF;
+  --color-primary-light: #F2EFFF;
+  --color-primary-dark: #3031B7;
+
+  /* Surfaces and text */
+  --color-background: #F5F6FA;
+  --color-surface: #FFFFFF;
+  --color-surface-low: #F8F9FC;
+  --color-text: #1C1D36;
+  --color-text-muted: #5B5C78;
+  --color-outline: #C7C5D6;
+  --color-border: #E6E7F0;
+
+  /* Success */
+  --color-success: #22C55E;
+  --color-success-bg: #ECFDF3;
+  --color-success-text: #006E2F;
+
+  /* Warning */
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FFF7E6;
+  --color-warning-text: #855300;
+
+  /* Error */
+  --color-error: #EF4444;
+  --color-error-bg: #FFEDEB;
+  --color-error-text: #B91A24;
+
+  /* Neutral */
+  --color-neutral-bg: #F1F2F6;
+  --color-neutral-text: #444460;
+
+  /* Typography */
+  --font-family: "Inter", sans-serif;
+
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-body-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-title: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --drawer-width: 420px;
+  --content-max-width: 1200px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
