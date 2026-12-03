@@ -223,7 +223,7 @@ ja palveluvastaavan tehtävistä.
 
 Käyttöliittymän prototypoinnissa hyödynsin Google Stitchiä.
 
-Generatiivista tekoälyä hyödynnettiin merkittävästi
+Generatiivista tekoälyä hyödynnettiin hieman
 teknisen toteutuksen suunnittelussa, koodin
 generoinnissa ja virheiden selvittämisessä.
 
